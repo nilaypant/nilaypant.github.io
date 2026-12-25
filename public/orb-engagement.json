@@ -1,6 +1,6 @@
 {
   "window_days": 30,
-  "updated_at": "2026-12-25T05:57:42.141Z",
+  "updated_at": "2026-12-25T13:43:47.417Z",
   "amplitude_project_id": "813517",
   "region": "US",
   "definition": "Unique interactions on Signal Orb nodes over the selected lookback window.",
